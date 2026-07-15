@@ -1,0 +1,164 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: url("./Images/Background.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #a34747;
+    padding: 20px;
+}
+
+/* Header */
+.Heading {
+    background-color: rgba(115, 125, 136, 0.85);
+    color: rgb(134, 17, 17);
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.Heading img {
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+/* Headings */
+h2 {
+    color: #bb6c13;
+    margin: 20px 0 10px;
+}
+
+/* Paragraph */
+p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Horizontal Line */
+hr {
+    margin: 20px 0;
+}
+
+/* List */
+ul {
+    margin-left: 25px;
+    line-height: 1.5;
+}
+
+/* Tables */
+table {
+    
+    border-collapse: collapse;
+    background: rgba(238, 239, 240, 0.9);
+}
+
+table,
+th,
+td {
+    border: 1px solid #999;
+}
+
+th {
+    background-color: #a01616;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+}
+
+/* Form */
+form {
+    width: 700px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+    height: 80px;
+}
+
+/* Radio & Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"],
+button,
+a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: #4f457a;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover,
+a:hover {
+    background-color: #9b8046;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    form,
+    table {
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    td,
+    th {
+        display: block;
+        width: 100%;
+    }
+
+    td {
+        margin-bottom: 10px;
+    }
+}
